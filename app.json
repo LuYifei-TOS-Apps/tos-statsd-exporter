@@ -1,0 +1,33 @@
+{
+  "id": "statsd-exporter",
+  "recipe": "statsd-exporter-v1",
+  "version": "0.31.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-statsd-exporter#readme",
+  "official": "https://github.com/prometheus/statsd_exporter",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "StatsD Exporter",
+      "auth": "The Prometheus Authors",
+      "descript": "Receive StatsD events over UDP or TCP and expose their metrics for Prometheus.",
+      "important": "NAS loopback ports 19235 for HTTP and 19236 for StatsD. Exported counters reset on restart.",
+      "release_note": "First TOS release with TCP and UDP ingestion and an HTTP metrics endpoint."
+    },
+    "zh-cn": {
+      "name": "StatsD Exporter",
+      "auth": "Prometheus 项目贡献者",
+      "descript": "通过 UDP 和 TCP 接收 StatsD 事件并向 Prometheus 提供指标。",
+      "important": "HTTP 使用 NAS 本机回环端口 19235，StatsD 使用 19236。重启会清空内存计数。",
+      "release_note": "首次发布 TOS 版本，支持 TCP、UDP 上报和 HTTP 指标接口。"
+    },
+    "zh-hk": {
+      "name": "StatsD Exporter",
+      "auth": "Prometheus 專案貢獻者",
+      "descript": "透過 UDP 和 TCP 接收 StatsD 事件並向 Prometheus 提供指標。",
+      "important": "HTTP 使用 NAS 本機迴環連接埠 19235，StatsD 使用 19236。重新啟動會清空記憶體計數。",
+      "release_note": "首次發佈 TOS 版本，支援 TCP、UDP 回報和 HTTP 指標介面。"
+    }
+  }
+}
